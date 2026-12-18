@@ -17,7 +17,7 @@ const EARLY_ACCESS_TABLE = process.env.EARLY_ACCESS_TABLE || "Early Access";
 const AIRTABLE_API = process.env.AIRTABLE_API_URL || "https://api.airtable.com";
 const RESEND_API = process.env.RESEND_API_URL || "https://api.resend.com";
 
-const FROM = "Korede at PlayLane <helloneighbour@playlane.co>";
+const FROM = "PlayLane <helloneighbour@playlane.co>";
 const SUBJECT = "What are you watching this Christmas?";
 const SEND_ID = "christmas-watchlist-2026-12"; // stops the same person getting this twice
 const IMG = "https://playlane.co/images/email";
