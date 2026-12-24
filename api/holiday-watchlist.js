@@ -168,7 +168,13 @@ function emailText() {
   return [
     "YOUR 2026 HOLIDAY WATCHLIST",
     "",
-    "Thank you for sharing your recommendations. Here is a collection of 12 brilliant films from around the world to enjoy with loved ones over the holidays.",
+    "A few days ago, I asked you to recommend some brilliant films to enjoy with loved ones over the holidays.",
+    "",
+    "So many of you wrote back with wonderful suggestions. Thank you for sharing a little of your love for cinema with us.",
+    "",
+    "We’ve brought together 12 of your recommendations. Think of this collection as a little Christmas gift from all of you to one another.",
+    "",
+    "Happy discovering!",
     "",
     ...FILMS.map((f, i) => `${i + 1}. ${f}`),
     "",
@@ -179,7 +185,8 @@ function emailText() {
     "Make a night of it. If you feel like sharing a photo or a little note from your evening, just reply.",
     "",
     "I hope you have a lovely Christmas, full of good films and even better company.",
-    "Korede, Founder of PlayLane",
+    "Korede",
+    "Founder of PlayLane",
     "",
     "playlane.co",
     "You’re receiving this because you joined PlayLane. To unsubscribe, reply with “Unsubscribe”.",
@@ -233,7 +240,10 @@ img{outline:none;border:0;text-decoration:none;-ms-interpolation-mode:bicubic;}
 </td></tr></table>
 </td></tr>
 <tr><td class="pad deck" style="padding:23px 28px 31px;font-size:17px;line-height:1.62;color:#F7F4EB;">
-<p style="margin:0;max-width:460px;">Thank you for sharing your recommendations. Here is a collection of 12 brilliant films from around the world to enjoy with loved ones over the holidays.</p>
+<p style="margin:0 0 14px;max-width:460px;">A few days ago, I asked you to recommend some brilliant films to enjoy with loved ones over the holidays.</p>
+<p style="margin:0 0 14px;max-width:460px;">So many of you wrote back with wonderful suggestions. Thank you for sharing a little of your love for cinema with us.</p>
+<p style="margin:0 0 14px;max-width:460px;">We’ve brought together 12 of your recommendations. Think of this collection as a little Christmas gift from all of you to one another.</p>
+<p style="margin:0;max-width:460px;">Happy discovering!</p>
 </td></tr>
 <tr><td class="pad" style="padding:0 28px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;table-layout:fixed;">
@@ -280,7 +290,8 @@ img{outline:none;border:0;text-decoration:none;-ms-interpolation-mode:bicubic;}
 </td></tr>
 <tr><td class="pad" align="left" style="padding:32px 28px 30px;color:#F7F4EB;">
 <p class="close" style="font-family:'PlayLane Editorial',Georgia,'Times New Roman',serif;font-style:italic;font-size:28px;line-height:1.27;letter-spacing:-.35px;margin:0 0 20px;">I hope you have a lovely Christmas, full of good films and even better company.</p>
-<p style="font-size:14px;line-height:1.5;margin:0;">Korede, Founder of PlayLane</p>
+<p style="font-size:14px;line-height:1.5;margin:0;">Korede</p>
+<p style="font-size:14px;line-height:1.5;margin:0;">Founder of PlayLane</p>
 </td></tr>
 <tr><td class="pad" style="padding:0 28px 20px;">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-top:1px solid #777668;">
